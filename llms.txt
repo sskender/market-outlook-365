@@ -1,0 +1,8 @@
+# Market Outlook 365
+
+> Periodic market updates by Sven Skender. Short, dated notes with sources, kept as a public track record and an archive to look back on. All posts are on one page, newest first; each has a publication date and a permalink anchor (#YYYY-MM-DD).
+
+## Links
+
+- [Market Outlook 365](https://sskender.com/mo365/): all posts on one page, newest first
+- [Sven Skender](https://sskender.com): author's personal website

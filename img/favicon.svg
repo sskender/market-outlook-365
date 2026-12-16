@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <style>
+    rect { fill: #111111; }
+    polyline { stroke: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      rect { fill: #f0f0f0; }
+      polyline { stroke: #0a0a0a; }
+    }
+  </style>
+  <rect width="64" height="64" rx="14" />
+  <polyline points="12,45 25,32 34,38 52,18" fill="none" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+</svg>
