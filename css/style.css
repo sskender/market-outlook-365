@@ -33,7 +33,7 @@ body {
 }
 
 .container {
-    max-width: 600px;
+    max-width: 680px;
     margin: 0 auto;
     padding: 4rem 1.5rem 3rem;
     animation: fadeIn 0.8s ease-out;
@@ -152,6 +152,42 @@ a:focus-visible {
     text-decoration: underline;
 }
 
+/* Long posts: rest of the text behind "Read more" (native <details>, no JS) */
+.post-body details {
+    margin-top: 0.8rem;
+}
+
+.post-body summary {
+    display: inline-block;
+    list-style: none;
+    cursor: pointer;
+    color: var(--link-color);
+    font-size: 0.88rem;
+}
+
+.post-body summary::-webkit-details-marker {
+    display: none;
+}
+
+.post-body summary::after {
+    content: " \2193";
+    font-size: 0.8em;
+}
+
+.post-body summary:hover {
+    text-decoration: underline;
+}
+
+.post-body summary:focus-visible {
+    outline: 2px solid var(--link-color);
+    outline-offset: 3px;
+    border-radius: 4px;
+}
+
+.post-body details[open] > summary {
+    display: none;
+}
+
 /* Reference links under the text */
 .links {
     list-style: none;
@@ -178,21 +214,17 @@ a:focus-visible {
     text-decoration: underline;
 }
 
-/* Image gallery under the text: thumbnails, click opens full image */
+/* Image gallery under the text: small thumbnails, click opens full image */
 .gallery {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(5, 1fr);
     gap: 0.5rem;
     margin-top: 1.25rem;
 }
 
-.gallery:has(> a:nth-child(2):last-child) {
-    grid-template-columns: repeat(2, 1fr);
-}
-
 .gallery a {
     display: block;
-    border-radius: 10px;
+    border-radius: 8px;
     overflow: hidden;
     box-shadow: 0 0 0 1px var(--line-color);
 }
@@ -201,17 +233,9 @@ a:focus-visible {
     display: block;
     width: 100%;
     height: auto;
-    aspect-ratio: 1 / 1;
+    aspect-ratio: 4 / 3;
     object-fit: cover;
     transition: transform 0.3s ease;
-}
-
-.gallery a:only-child {
-    grid-column: 1 / -1;
-}
-
-.gallery a:only-child img {
-    aspect-ratio: 16 / 10;
 }
 
 .gallery a:hover img {
@@ -232,11 +256,12 @@ a:focus-visible {
     }
 
     .gallery {
+        grid-template-columns: repeat(4, 1fr);
         gap: 0.35rem;
     }
 
     .gallery a {
-        border-radius: 8px;
+        border-radius: 6px;
     }
 }
 

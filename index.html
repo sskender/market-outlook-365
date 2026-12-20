@@ -82,14 +82,17 @@
 
 <!--
     POST TEMPLATE (see AGENTS.md). Copy below the "NEW POSTS GO HERE" line.
-    Drop the links or gallery block if unused. Images: img/posts/YYYY-MM-DD/1.jpg, 2.jpg ...
+    Drop the details, links or gallery block if unused. Images: img/posts/YYYY-MM-DD/1.jpg, 2.jpg ...
 
             <article class="post" id="YYYY-MM-DD" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
                 <time datetime="YYYY-MM-DD" itemprop="datePublished">Month D, YYYY</time>
                 <h2 itemprop="headline"><a href="#YYYY-MM-DD">Post title</a></h2>
                 <div class="post-body" itemprop="articleBody">
-                    <p>First paragraph. Keep it short.</p>
-                    <p>Optional second paragraph, can contain an <a href="https://example.com">inline link</a>.</p>
+                    <p>First paragraph. Can contain an <a href="https://example.com">inline link</a>.</p>
+                    <details>
+                        <summary>Read more</summary>
+                        <p>Long posts only: all paragraphs after the first.</p>
+                    </details>
                 </div>
                 <ul class="links">
                     <li><a href="https://example.com" rel="noopener">Source or reference title</a></li>
